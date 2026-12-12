@@ -24,7 +24,7 @@ def open_browser():
     webbrowser.open(f'http://localhost:{PORT}')
 
 print("=" * 60)
-print("  🏔️  INNER FLOW - PREVIEW SERVER")
+print("  INNER FLOW - PREVIEW SERVER")
 print("=" * 60)
 print()
 print("NOTE: This is a PREVIEW server showing project files.")
